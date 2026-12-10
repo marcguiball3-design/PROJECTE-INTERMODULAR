@@ -1,6 +1,6 @@
 # Sistema de registro de equipos – TRIADA SPORT
 
-**Proyecto Intermodular – Actividad 3**
+**Proyecto Intermodular – Actividad 3**                                                                                                                    Marcos Guillen B / Nabil Aisatin 
 
 ## Contexto
 
